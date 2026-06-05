@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026 加州自驾旅行方案｜上海出发 9/28-10/7</title>
+  <meta name="description" content="两人从上海出发的美国加州自驾旅行方案：机票城市比较、旧金山到洛杉矶路线、酒店餐厅租车和预算。" />
+  <style>
+    :root {
+      --ink: #1c2328;
+      --muted: #65717c;
+      --line: #d9e1e7;
+      --paper: #fbfaf7;
+      --white: #ffffff;
+      --sage: #54746a;
+      --sage-dark: #2d4f47;
+      --ocean: #2f6f8f;
+      --sun: #d99a36;
+      --coral: #c7664d;
+      --mist: #eef4f1;
+      --blue-mist: #edf5f8;
+      --shadow: 0 14px 34px rgba(28, 35, 40, .10);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.62;
+    }
+
+    a { color: var(--ocean); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .hero {
+      min-height: 72vh;
+      display: grid;
+      align-items: end;
+      color: var(--white);
+      background:
+        linear-gradient(180deg, rgba(13, 28, 35, .12) 0%, rgba(13, 28, 35, .58) 78%),
+        url("https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1800&q=82") center/cover no-repeat;
+    }
+
+    .hero-inner {
+      width: min(1120px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 96px 0 56px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 14px;
+      padding: 7px 12px;
+      border: 1px solid rgba(255, 255, 255, .38);
+      background: rgba(255, 255, 255, .12);
+      backdrop-filter: blur(10px);
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    h1 {
+      max-width: 900px;
+      margin: 0;
+      font-size: clamp(36px, 6vw, 66px);
+      line-height: 1.02;
+      letter-spacing: 0;
+      text-shadow: 0 3px 18px rgba(0, 0, 0, .34);
+    }
+
+    .hero-copy {
+      max-width: 780px;
+      margin: 18px 0 0;
+      font-size: clamp(17px, 2.2vw, 22px);
+      color: rgba(255, 255, 255, .92);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, .30);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      max-width: 960px;
+      margin: 30px 0 0;
+    }
+
+    .hero-stat {
+      border: 1px solid rgba(255, 255, 255, .28);
+      background: rgba(255, 255, 255, .12);
+      backdrop-filter: blur(10px);
+      padding: 14px;
+      min-height: 94px;
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .hero-stat span {
+      display: block;
+      margin-top: 5px;
+      color: rgba(255, 255, 255, .84);
+      font-size: 13px;
+    }
+
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid var(--line);
+      background: rgba(251, 250, 247, .92);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-inner {
+      width: min(1120px, calc(100% - 28px));
+      margin: 0 auto;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 0;
+    }
+
+    .nav-inner a {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 9px 12px;
+      border: 1px solid transparent;
+    }
+
+    .nav-inner a:hover {
+      border-color: var(--line);
+      background: var(--white);
+      text-decoration: none;
+    }
+
+    section {
+      padding: 54px 0;
+    }
+
+    .band-white { background: var(--white); }
+    .band-mist { background: var(--mist); }
+    .band-blue { background: var(--blue-mist); }
+
+    .wrap {
+      width: min(1120px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(260px, 420px);
+      gap: 28px;
+      align-items: end;
+      margin-bottom: 26px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .notice {
+      border-left: 5px solid var(--sun);
+      background: #fff6e6;
+      padding: 16px 18px;
+      margin: 22px 0 0;
+    }
+
+    .notice strong { color: #7a4c10; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .card.flat {
+      box-shadow: none;
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 21px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    .kicker {
+      display: inline-block;
+      margin-bottom: 10px;
+      color: var(--sage-dark);
+      font-weight: 800;
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 9px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    .metric {
+      display: grid;
+      gap: 6px;
+      padding: 16px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+
+    .metric strong {
+      font-size: 24px;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      border: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    th, td {
+      padding: 12px 11px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--sage-dark);
+      background: #f4f7f5;
+      font-size: 13px;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    .route-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(110px, 1fr));
+      gap: 10px;
+      margin: 20px 0 0;
+    }
+
+    .route-stop {
+      position: relative;
+      min-height: 102px;
+      padding: 14px;
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+
+    .route-stop::after {
+      content: "";
+      position: absolute;
+      right: -10px;
+      top: 50%;
+      width: 10px;
+      height: 2px;
+      background: var(--sage);
+    }
+
+    .route-stop:last-child::after { display: none; }
+
+    .route-stop b {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 16px;
+    }
+
+    .route-stop span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .day {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr);
+      gap: 22px;
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .day:first-child { border-top: 0; }
+
+    .day-date {
+      position: sticky;
+      top: 64px;
+      align-self: start;
+      color: var(--sage-dark);
+      font-weight: 850;
+    }
+
+    .day-date span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 650;
+      margin-top: 5px;
+    }
+
+    .day-body h3 {
+      margin: 0 0 12px;
+      font-size: 24px;
+    }
+
+    .slots {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+
+    .slot {
+      border: 1px solid var(--line);
+      background: var(--white);
+      padding: 14px;
+      min-height: 132px;
+    }
+
+    .slot b {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--sage-dark);
+      font-size: 13px;
+    }
+
+    .hotel-line,
+    .drive-line {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      background: #fbfcfb;
+      margin-top: 10px;
+    }
+
+    .hotel-line i,
+    .drive-line i {
+      width: 30px;
+      height: 30px;
+      display: inline-grid;
+      place-items: center;
+      background: var(--sage);
+      color: var(--white);
+      font-style: normal;
+      flex: 0 0 auto;
+    }
+
+    .img-band {
+      min-height: 230px;
+      background-position: center;
+      background-size: cover;
+      border: 1px solid var(--line);
+      margin: 16px 0 0;
+    }
+
+    .img-coast {
+      background-image:
+        linear-gradient(90deg, rgba(28,35,40,.55), rgba(28,35,40,.08)),
+        url("https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1500&q=80");
+    }
+
+    .img-la {
+      background-image:
+        linear-gradient(90deg, rgba(28,35,40,.52), rgba(28,35,40,.05)),
+        url("https://images.unsplash.com/photo-1534190760961-74e8c1c5c3da?auto=format&fit=crop&w=1500&q=80");
+    }
+
+    .hotel-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .hotel {
+      border: 1px solid var(--line);
+      background: var(--white);
+      padding: 16px;
+    }
+
+    .hotel h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+
+    .price {
+      display: inline-block;
+      margin: 8px 0;
+      padding: 4px 8px;
+      background: #eef5f2;
+      color: var(--sage-dark);
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .budget-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .budget-total {
+      position: sticky;
+      top: 70px;
+      border: 1px solid var(--sage);
+      background: var(--sage-dark);
+      color: var(--white);
+      padding: 22px;
+    }
+
+    .budget-total strong {
+      display: block;
+      font-size: 34px;
+      line-height: 1.1;
+    }
+
+    .budget-total span {
+      display: block;
+      color: rgba(255,255,255,.82);
+      margin-top: 8px;
+    }
+
+    .checklist {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .check-item {
+      display: grid;
+      grid-template-columns: 30px minmax(0, 1fr);
+      gap: 10px;
+      align-items: start;
+      border: 1px solid var(--line);
+      background: var(--white);
+      padding: 12px;
+    }
+
+    .check-item b {
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      background: var(--coral);
+      color: var(--white);
+      font-size: 13px;
+    }
+
+    .source-list {
+      columns: 2;
+      column-gap: 32px;
+      padding-left: 18px;
+    }
+
+    .source-list li {
+      break-inside: avoid;
+      margin: 0 0 10px;
+    }
+
+    .print-note {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 900px) {
+      .hero { min-height: 78vh; }
+      .hero-stats,
+      .grid-2,
+      .grid-3,
+      .section-head,
+      .budget-wrap {
+        grid-template-columns: 1fr;
+      }
+      .route-strip,
+      .hotel-grid,
+      .slots {
+        grid-template-columns: 1fr;
+      }
+      .route-stop::after { display: none; }
+      .day {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .day-date {
+        position: static;
+      }
+      .budget-total {
+        position: static;
+      }
+      .source-list {
+        columns: 1;
+      }
+    }
+
+    @media print {
+      .sticky-nav { display: none; }
+      .hero { min-height: auto; color: var(--ink); background: none; }
+      .hero-inner { padding: 24px 0; }
+      .hero-copy, .hero-stat span { color: var(--ink); }
+      .hero-stat { border-color: var(--line); background: var(--white); }
+      section { padding: 24px 0; }
+      .card, .hotel { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026.09.28 - 2026.10.07｜上海出发｜两人加州自驾</p>
+      <h1>旧金山往返，沿海岸线去洛杉矶，把预算压进每人 2.5 万。</h1>
+      <p class="hero-copy">主方案避开高价开口程：先在旧金山不租车玩两天，再从 SFO 取车南下 Monterey、Big Sur、Pismo、Santa Barbara 和洛杉矶，最后快速回 SFO 直飞上海。</p>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>¥21,800-24,800</strong><span>每人全包预估，含机票，不含购物</span></div>
+        <div class="hero-stat"><strong>8 晚</strong><span>3 星级以上酒店，两人一间</span></div>
+        <div class="hero-stat"><strong>6 天</strong><span>SFO 同点取还车，避开市区停车</span></div>
+        <div class="hero-stat"><strong>约 1,000 英里</strong><span>海岸线慢走 + I-5 快速返程</span></div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="页面导航">
+    <div class="nav-inner">
+      <a href="#decision">结论</a>
+      <a href="#flights">机票</a>
+      <a href="#route">路线</a>
+      <a href="#itinerary">每日行程</a>
+      <a href="#hotels">酒店</a>
+      <a href="#car">租车</a>
+      <a href="#food">餐厅</a>
+      <a href="#budget">预算</a>
+      <a href="#booking">预订清单</a>
+      <a href="#sources">来源</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="decision" class="band-white">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Executive call</span>
+            <h2>最推荐的票和路线</h2>
+          </div>
+          <p class="lead">数据核验日：2026-06-05。航班和酒店价格会波动，下面给的是决策阈值和可执行方案，不替代最终出票页。</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>首选机票</h3>
+            <p><strong>上海 PVG/SHA ⇄ 旧金山 SFO</strong>。如果同城往返能做到 <strong>¥7,000-8,500/人</strong>，直接优先锁定，尤其是直飞或单次短转机。</p>
+            <div class="pill-row">
+              <span class="pill">直飞优先</span>
+              <span class="pill">10/6 从 SFO 起飞</span>
+              <span class="pill">10/7 到上海</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>什么时候换香港</h3>
+            <p>香港到 LAX/SFO 的九月均价更低，但你还要从上海定位去香港。只有当 <strong>HKG 往返加州 ≤¥5,900/人</strong> 且上海往返香港总成本 ≤¥1,500/人时，才值得折腾。</p>
+            <div class="pill-row">
+              <span class="pill">裸票最低</span>
+              <span class="pill">多一次转场</span>
+              <span class="pill">看总成本</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>什么时候用开口程</h3>
+            <p>洛杉矶进、旧金山出能少开一天车，但现在你看到过万票价，价差太大。只有当开口程比同城往返贵 <strong>≤¥1,500/人</strong> 时才重新考虑。</p>
+            <div class="pill-row">
+              <span class="pill">省 1 天车程</span>
+              <span class="pill">票价常贵</span>
+              <span class="pill">价差小再买</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="notice">
+          <strong>关键判断：</strong>这次不是追求“单张机票最低”，而是追求“从上海实际出发的总成本最低”。香港、北京、广州的裸票有时便宜，但加上国内定位交通、额外时间和行李衔接风险后，上海往返旧金山仍是最稳解。
+        </div>
+      </div>
+    </section>
+
+    <section id="flights" class="band-mist">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Airfare scan</span>
+            <h2>中国出发城市与返程城市比较</h2>
+          </div>
+          <p class="lead">价格用公开页面的九月/十月均价和近期低价做基准，按 1 USD≈¥7.2 粗算。 exact fare 需要用携程/航司多城市或往返页最终确认。</p>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>方案</th>
+              <th>公开价线索</th>
+              <th>上海旅客实际判断</th>
+              <th>建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>香港 HKG ⇄ LAX</td>
+              <td>Trip.com 九月往返均价约 US$820；HKG ⇄ SFO 九月约 US$836。</td>
+              <td>裸票约 ¥5,900-6,100，但要加上海⇄香港定位、可能的前一晚住宿和过关时间。</td>
+              <td>只有总价比上海直飞省 ¥1,200+/人时才选。</td>
+            </tr>
+            <tr>
+              <td>北京 PEK/BJS ⇄ SFO</td>
+              <td>Trip.com 北京到 SFO 九月往返均价约 US$903；北京到 LAX 九月约 US$1,247。</td>
+              <td>北京到 SFO 裸票可能便宜，但上海⇄北京定位后优势变小。</td>
+              <td>除非你愿意先去北京，且总价低于上海方案 ¥1,000+/人。</td>
+            </tr>
+            <tr>
+              <td>上海 PVG/SHA ⇄ SFO</td>
+              <td>Trip.com 九月往返均价约 US$1,039；Google Flights 典型低价区间约 US$680-1,100。</td>
+              <td>你看到 ¥7k+ 很合理；直飞可用美联航/东航，时间成本最低。</td>
+              <td><strong>主推。≤¥8,500/人可买；≤¥7,800 很好。</strong></td>
+            </tr>
+            <tr>
+              <td>上海 ⇄ LAX</td>
+              <td>Trip.com 九月往返均价约 US$1,147；PVG-LAX 有东航/达美/美联航直飞。</td>
+              <td>适合 LAX 便宜明显的情况，但旧金山是必去城市，回头路类似。</td>
+              <td>LAX 比 SFO 便宜 ¥800+/人时可换。</td>
+            </tr>
+            <tr>
+              <td>广州 CAN ⇄ LAX</td>
+              <td>Trip.com 九月往返均价约 US$1,061；南航有直飞。</td>
+              <td>裸票不一定比上海低，定位广州后通常不划算。</td>
+              <td>只有南航直飞大促时备选。</td>
+            </tr>
+            <tr>
+              <td>深圳 SZX ⇄ LAX</td>
+              <td>Trip.com 近期可见 1 停往返低价约 US$869，直飞往返约 US$1,283 起。</td>
+              <td>低价多为转机/长时段；上海定位深圳后不稳定。</td>
+              <td>作为价格监控项，不作为主方案。</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="grid-2" style="margin-top:18px;">
+          <article class="card flat">
+            <h3>推荐出票搜索方式</h3>
+            <p>先搜同城往返：上海 ⇄ SFO、上海 ⇄ LAX、香港 ⇄ SFO、香港 ⇄ LAX。再搜开口程：上海 → LAX / SFO → 上海。不要只看票面价格，要把定位航班、额外酒店、行李和误机风险一起算。</p>
+          </article>
+          <article class="card flat">
+            <h3>转机规则</h3>
+            <p>优先直飞。低价转机优先香港、首尔、东京，尽量同一张票、同一机场、转机 2-5 小时。加拿大转机不作为首选，因为中国护照过境条件更容易踩规则。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="route" class="band-white">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Route design</span>
+            <h2>完整路线</h2>
+          </div>
+          <p class="lead">前两天不用车，省旧金山市区停车；中段沿海岸线南下，风景最强；最后 LA 到 SFO 用 I-5 快速返回。</p>
+        </div>
+
+        <div class="route-strip">
+          <div class="route-stop"><b>旧金山</b><span>城市、金门、恶魔岛</span></div>
+          <div class="route-stop"><b>Monterey</b><span>海岸、17-Mile Drive</span></div>
+          <div class="route-stop"><b>Big Sur / Pismo</b><span>1号公路核心段</span></div>
+          <div class="route-stop"><b>洛杉矶</b><span>Getty、Griffith、环球影城</span></div>
+          <div class="route-stop"><b>SFO 机场</b><span>还车、返沪</span></div>
+        </div>
+
+        <div class="img-band img-coast" role="img" aria-label="加州海岸线视觉图"></div>
+
+        <div class="grid-3" style="margin-top:18px;">
+          <div class="metric"><strong>Day 1-2</strong><span>旧金山无车，公共交通/打车为主</span></div>
+          <div class="metric"><strong>Day 3-7</strong><span>自驾 SFO → Monterey → Pismo → LA</span></div>
+          <div class="metric"><strong>Day 8</strong><span>LA → SFO，预留 8 小时含休息</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="itinerary" class="band-mist">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Daily plan</span>
+            <h2>每日详细行程</h2>
+          </div>
+          <p class="lead">时间按两个人第一次加州旅行、要舒服但不浪费预算来排。每一天都给了餐厅、住宿和驾驶段。</p>
+        </div>
+
+        <article class="day">
+          <div class="day-date">9/28 周一<span>上海 → 旧金山</span></div>
+          <div class="day-body">
+            <h3>抵达旧金山，轻量适应时差</h3>
+            <div class="slots">
+              <div class="slot"><b>上午/中午</b>上海出发。若订直飞，优先选 PVG → SFO 中午出发、同日上午抵达的班次。</div>
+              <div class="slot"><b>下午</b>到 SFO 后直接进城或住 Fisherman's Wharf / Union Square。不取车，避免第一天疲劳驾驶。</div>
+              <div class="slot"><b>晚上</b>Ferry Building、Embarcadero 慢走；晚餐选 Hog Island Oyster 或 R&G Lounge / Z & Y。</div>
+            </div>
+            <div class="hotel-line"><i>住</i><div><strong>旧金山 1/2：</strong>Hotel Caza Fisherman's Wharf、Handlery Union Square 或 Coventry Motor Inn。预算：约 US$170-260/晚税前后浮动。</div></div>
+            <div class="drive-line"><i>行</i><div>机场到市区：BART 或 Uber/Lyft。两人带行李时，机场打车通常更省心。</div></div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-date">9/29 周二<span>旧金山经典日</span></div>
+          <div class="day-body">
+            <h3>金门大桥、恶魔岛和唐人街</h3>
+            <div class="slots">
+              <div class="slot"><b>上午</b>Palace of Fine Arts → Crissy Field → Golden Gate Bridge 观景。天气好再去 Battery Spencer。</div>
+              <div class="slot"><b>下午</b>恶魔岛 Day Tour，建议订 13:00-14:30 左右船班，留足码头时间。</div>
+              <div class="slot"><b>晚上</b>Chinatown + North Beach。晚餐：Z & Y、R&G Lounge；想吃意面可去 Sotto Mare 或 Tony's Pizza。</div>
+            </div>
+            <div class="hotel-line"><i>住</i><div><strong>旧金山 2/2：</strong>同一酒店，不换房。不要为了省几十美元住到太远区域。</div></div>
+            <div class="drive-line"><i>行</i><div>继续不租车。恶魔岛票官方成人 Day Tour 约 US$47.95，热门日期提前买。</div></div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-date">9/30 周三<span>旧金山 → Monterey</span></div>
+          <div class="day-body">
+            <h3>取车，沿海岸线开到 Monterey</h3>
+            <div class="slots">
+              <div class="slot"><b>上午</b>从 SFO 或市区取车。路线：SF → Half Moon Bay → Pigeon Point Lighthouse。</div>
+              <div class="slot"><b>下午</b>Santa Cruz 短停，继续到 Monterey。若时间够，去 Cannery Row 或 Old Fisherman's Wharf。</div>
+              <div class="slot"><b>晚上</b>Monterey 晚餐：Old Fisherman's Grotto、Alta Bakery 周边，或去 Carmel 吃 Dametra Cafe。</div>
+            </div>
+            <div class="hotel-line"><i>住</i><div><strong>Monterey / Carmel：</strong>Best Western Plus Monterey Inn、Casa Munras Garden Hotel & Spa、Hotel Abrego。预算：约 US$180-260/晚。</div></div>
+            <div class="drive-line"><i>驾</i><div>约 120-140 英里，净驾驶 3-4 小时。<a href="https://www.google.com/maps/dir/San+Francisco/Half+Moon+Bay/Pigeon+Point+Lighthouse/Santa+Cruz/Monterey" target="_blank" rel="noreferrer">查看地图路线</a></div></div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-date">10/1 周四<span>Monterey → Big Sur → Pismo</span></div>
+          <div class="day-body">
+            <h3>1号公路核心景观日</h3>
+            <div class="slots">
+              <div class="slot"><b>上午</b>17-Mile Drive → Lone Cypress → Carmel-by-the-Sea。午餐：La Bicyclette 或 Carmel Bakery。</div>
+              <div class="slot"><b>下午</b>Bixby Creek Bridge、Pfeiffer Beach、Julia Pfeiffer Burns / McWay Falls，继续南下。</div>
+              <div class="slot"><b>晚上</b>Morro Bay 或 Pismo Beach。晚餐：Splash Cafe、Giuseppe's Cucina Rustica 或 Ventana Grill。</div>
+            </div>
+            <div class="hotel-line"><i>住</i><div><strong>Pismo / SLO：</strong>Oxford Suites Pismo Beach、Apple Farm Inn、SeaCrest OceanFront Hotel。预算：约 US$150-240/晚。</div></div>
+            <div class="drive-line"><i>驾</i><div>约 160-190 英里，净驾驶 4-5 小时。出发前必须查 Caltrans / Big Sur 路况；若 CA-1 关闭，改走 US-101。<a href="https://www.google.com/maps/dir/Monterey/Carmel-by-the-Sea/Bixby+Creek+Bridge/Julia+Pfeiffer+Burns+State+Park/Pismo+Beach" target="_blank" rel="noreferrer">查看地图路线</a></div></div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-date">10/2 周五<span>Pismo → Santa Barbara → LA</span></div>
+          <div class="day-body">
+            <h3>中海岸收尾，进入洛杉矶</h3>
+            <div class="slots">
+              <div class="slot"><b>上午</b>Pismo Beach 走海边，开去 Solvang。喜欢丹麦小镇就停 60-90 分钟。</div>
+              <div class="slot"><b>下午</b>Santa Barbara Courthouse、Stearns Wharf。午餐：La Super-Rica Taqueria 或 Shellfish Company。</div>
+              <div class="slot"><b>晚上</b>抵达 LA，建议住 El Segundo / South Bay。晚餐可去 Manhattan Beach 或 Koreatown。</div>
+            </div>
+            <div class="hotel-line"><i>住</i><div><strong>洛杉矶 1/3：</strong>Hyatt House LAX/El Segundo、AC Hotel South Bay、Hilton Garden Inn LAX/El Segundo。预算：约 US$170-250/晚。</div></div>
+            <div class="drive-line"><i>驾</i><div>约 190-220 英里，净驾驶 4-5 小时。<a href="https://www.google.com/maps/dir/Pismo+Beach/Solvang/Santa+Barbara/El+Segundo" target="_blank" rel="noreferrer">查看地图路线</a></div></div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-date">10/3 周六<span>洛杉矶西线 + 日落</span></div>
+          <div class="day-body">
+            <h3>Getty、Beverly Hills、Griffith Observatory</h3>
+            <div class="slots">
+              <div class="slot"><b>上午</b>Getty Center。门票免费但需 timed-entry reservation，停车另付。预留 2.5-3 小时。</div>
+              <div class="slot"><b>下午</b>Rodeo Drive / Beverly Hills 短停，Hollywood Walk of Fame 只建议打卡，不久留。</div>
+              <div class="slot"><b>晚上</b>Griffith Observatory 看日落和夜景。晚餐：Jitlada、Sun Nong Dan、Quarters Korean BBQ。</div>
+            </div>
+            <div class="hotel-line"><i>住</i><div><strong>洛杉矶 2/3：</strong>同一酒店。周六 LA 停车和交通波动大，景点之间不要排太满。</div></div>
+            <div class="drive-line"><i>行</i><div>LA 当天预计开 45-75 英里。Getty 和 Griffith 都要留停车时间。</div></div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-date">10/4 周日<span>影城日或海滩日</span></div>
+          <div class="day-body">
+            <h3>两套玩法，按预算选择</h3>
+            <div class="slots">
+              <div class="slot"><b>A 玩法：环球影城</b>Universal Studios Hollywood 一整天。适合第一次来 LA、想玩主题乐园的人。预算约 US$110-170/人。</div>
+              <div class="slot"><b>B 玩法：华纳 + 海滩</b>Warner Bros Studio Tour 半天，再去 Santa Monica / Venice。预算更低，节奏更松。</div>
+              <div class="slot"><b>吃什么</b>早餐 Porto's Bakery；午餐 Universal CityWalk 或 Sawtelle；晚餐可选 Sonoratown、Guelaguetza、Colapasta。</div>
+            </div>
+            <div class="hotel-line"><i>住</i><div><strong>洛杉矶 3/3：</strong>同一酒店。若选环球影城，建议早到并购买可退改票，视票价决定是否要 Express。</div></div>
+            <div class="drive-line"><i>行</i><div>如果住 El Segundo，去 Universal 单程通常 45-75 分钟；周日早出发能避开一部分拥堵。</div></div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-date">10/5 周一<span>LA → SFO 机场</span></div>
+          <div class="day-body">
+            <h3>快速返程，还车住机场</h3>
+            <div class="slots">
+              <div class="slot"><b>上午</b>早餐后 8:00 前出发，走 I-5 北上。不要再安排 LA 景点。</div>
+              <div class="slot"><b>下午</b>休息点：Harris Ranch、Casa de Fruta、Gilroy。途中加满油，保留票据。</div>
+              <div class="slot"><b>晚上</b>抵达 SFO 机场附近，还车或第二天早还。晚餐：New England Lobster Market 或 Millbrae 亚洲餐厅。</div>
+            </div>
+            <div class="hotel-line"><i>住</i><div><strong>SFO 机场：</strong>Hotel 1550 SFO、Aloft SFO、Hyatt Regency SFO。预算：约 US$150-230/晚。</div></div>
+            <div class="drive-line"><i>驾</i><div>约 380-410 英里，净驾驶 6.5-7.5 小时。<a href="https://www.google.com/maps/dir/El+Segundo/Harris+Ranch+Restaurant/San+Francisco+International+Airport" target="_blank" rel="noreferrer">查看地图路线</a></div></div>
+          </div>
+        </article>
+
+        <article class="day">
+          <div class="day-date">10/6 周二<span>SFO → 上海</span></div>
+          <div class="day-body">
+            <h3>返程日</h3>
+            <div class="slots">
+              <div class="slot"><b>上午</b>如果前一晚未还车，早餐后还车。SFO 国际航班建议提前 3 小时到机场。</div>
+              <div class="slot"><b>中午/下午</b>SFO → PVG/SHA。直飞参考时段通常为中午到下午出发，第二天傍晚到上海。</div>
+              <div class="slot"><b>晚上</b>飞机上。提前准备好行李重量，避免回程超重。</div>
+            </div>
+            <div class="hotel-line"><i>飞</i><div><strong>10/7 周三：</strong>落地上海。若回程到香港或北京，再加国内段会明显增加疲劳，不推荐作为默认方案。</div></div>
+          </div>
+        </article>
+
+        <div class="img-band img-la" role="img" aria-label="洛杉矶城市视觉图"></div>
+      </div>
+    </section>
+
+    <section id="hotels" class="band-white">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Hotels</span>
+            <h2>酒店建议</h2>
+          </div>
+          <p class="lead">全部按 3 星级以上、两人一间、尽量少交停车费来选。先订可取消价，再每周刷一次降价。</p>
+        </div>
+
+        <div class="hotel-grid">
+          <article class="hotel">
+            <h3>旧金山 2 晚</h3>
+            <p><strong>首选：</strong>Hotel Caza Fisherman's Wharf 或 Handlery Union Square。</p>
+            <p><strong>备选：</strong>Coventry Motor Inn，Marina 区域更安静。</p>
+            <span class="price">约 US$170-260/晚</span>
+            <p>第一段不租车，靠步行、公交和打车，住得靠近码头/市中心更省时间。</p>
+          </article>
+
+          <article class="hotel">
+            <h3>Monterey 1 晚</h3>
+            <p><strong>首选：</strong>Best Western Plus Monterey Inn。</p>
+            <p><strong>备选：</strong>Casa Munras Garden Hotel & Spa、Hotel Abrego。</p>
+            <span class="price">约 US$180-260/晚</span>
+            <p>离 Fisherman's Wharf、Cannery Row、17-Mile Drive 都近，第二天上 1 号公路方便。</p>
+          </article>
+
+          <article class="hotel">
+            <h3>Pismo/SLO 1 晚</h3>
+            <p><strong>首选：</strong>Oxford Suites Pismo Beach。</p>
+            <p><strong>备选：</strong>Apple Farm Inn、SeaCrest OceanFront Hotel。</p>
+            <span class="price">约 US$150-240/晚</span>
+            <p>这晚的目标是休息和控制预算，不建议住 Big Sur 内部，价格太高。</p>
+          </article>
+
+          <article class="hotel">
+            <h3>LA + SFO 机场 4 晚</h3>
+            <p><strong>LA：</strong>Hyatt House LAX/El Segundo、AC Hotel South Bay。</p>
+            <p><strong>SFO：</strong>Hotel 1550 SFO、Aloft SFO。</p>
+            <span class="price">约 US$150-250/晚</span>
+            <p>LA 住 South Bay/El Segundo 能控停车和安全；最后一晚住机场避免误机。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="car" class="band-blue">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Rental car</span>
+            <h2>租车方案</h2>
+          </div>
+          <p class="lead">推荐 SFO 同点取还，避免异地还车费。两个人不用 SUV，除非行李很多；中型轿车更省油。</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>推荐订单</h3>
+            <table>
+              <tbody>
+                <tr><th>取车</th><td>9/30 09:30，SFO Rental Car Center 或 SF 市区门店</td></tr>
+                <tr><th>还车</th><td>10/5 晚上或 10/6 上午，SFO 同点还</td></tr>
+                <tr><th>车型</th><td>Intermediate / Standard Sedan，Toyota Corolla、Camry、Jetta 同级</td></tr>
+                <tr><th>公司</th><td>Alamo、Enterprise、National、Hertz、Avis 优先；Fox/Thrifty 只有价差大时考虑</td></tr>
+                <tr><th>预算</th><td>基础约 US$30-55/天；含税费和保险按 US$420-620 预留</td></tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="card">
+            <h3>租车注意事项</h3>
+            <p>用中国驾照租车时，带原件和英文翻译件。保险看信用卡是否覆盖 CDW；如果不确定，直接买租车公司 CDW/LDW，不要在柜台被加无关升级。</p>
+            <p>避免 LA 收费快速路和旧金山桥梁反复通行。Golden Gate Bridge 等桥费可能通过车牌收费，租车公司会加服务费；本路线可以基本避开。</p>
+            <div class="pill-row">
+              <a class="pill" href="https://www.kayak.com/San-Francisco-Airport-Car-Rentals.SFO.cap.ksp" target="_blank" rel="noreferrer">KAYAK SFO 租车</a>
+              <a class="pill" href="https://www.alamo.com/en/car-rental-locations/us/ca/san-francisco-international-airport-34bt.html" target="_blank" rel="noreferrer">Alamo SFO</a>
+              <a class="pill" href="https://www.nationalcar.com/en/car-rental/locations/us/ca/san-francisco-international-airport-34bt.html" target="_blank" rel="noreferrer">National SFO</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="food" class="band-white">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Food map</span>
+            <h2>餐厅清单</h2>
+          </div>
+          <p class="lead">按“好吃、顺路、预算可控”筛，不做纯网红堆砌。贵餐厅只作为可选项。</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card flat">
+            <h3>旧金山</h3>
+            <p><strong>Ferry Building：</strong>Hog Island Oyster、Gott's Roadside。</p>
+            <p><strong>Chinatown：</strong>Z & Y、R&G Lounge；想升级再看 Mister Jiu's。</p>
+            <p><strong>North Beach：</strong>Sotto Mare、Tony's Pizza Napoletana。</p>
+          </article>
+
+          <article class="card flat">
+            <h3>中海岸</h3>
+            <p><strong>Carmel：</strong>La Bicyclette、Dametra Cafe。</p>
+            <p><strong>Big Sur：</strong>Nepenthe 适合景观餐，不追求性价比。</p>
+            <p><strong>Pismo/SLO：</strong>Splash Cafe、Giuseppe's、Scout Coffee。</p>
+          </article>
+
+          <article class="card flat">
+            <h3>洛杉矶</h3>
+            <p><strong>早餐：</strong>Porto's Bakery、Sidecar Doughnuts。</p>
+            <p><strong>韩餐：</strong>Sun Nong Dan、Quarters、Park's BBQ。</p>
+            <p><strong>特色：</strong>Sonoratown、Guelaguetza、Jitlada、Colapasta。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="budget" class="band-mist">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Budget</span>
+            <h2>预算拆解</h2>
+          </div>
+          <p class="lead">目标是每人最多 ¥25,000。下面按两人总价和人均同时列出，购物不计入。</p>
+        </div>
+
+        <div class="budget-wrap">
+          <div>
+            <table>
+              <thead>
+                <tr>
+                  <th>项目</th>
+                  <th>两人预算</th>
+                  <th>人均</th>
+                  <th>控制方法</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>国际机票</td>
+                  <td>¥15,000-18,000</td>
+                  <td>¥7,500-9,000</td>
+                  <td>主抓上海⇄SFO；超过 ¥9,200/人再看香港/北京。</td>
+                </tr>
+                <tr>
+                  <td>8 晚酒店</td>
+                  <td>¥10,500-13,500</td>
+                  <td>¥5,250-6,750</td>
+                  <td>3 星级以上，可取消价；LA 住 El Segundo/South Bay 控停车。</td>
+                </tr>
+                <tr>
+                  <td>租车 + 保险</td>
+                  <td>¥3,200-4,500</td>
+                  <td>¥1,600-2,250</td>
+                  <td>SFO 同点取还，中型轿车，不异地还车。</td>
+                </tr>
+                <tr>
+                  <td>油费/停车/路费</td>
+                  <td>¥1,800-2,800</td>
+                  <td>¥900-1,400</td>
+                  <td>旧金山不租车；酒店优先免费或低价停车。</td>
+                </tr>
+                <tr>
+                  <td>餐饮</td>
+                  <td>¥7,000-8,500</td>
+                  <td>¥3,500-4,250</td>
+                  <td>每天一顿正式餐，其余快餐/咖啡/简餐。</td>
+                </tr>
+                <tr>
+                  <td>门票活动</td>
+                  <td>¥2,800-5,000</td>
+                  <td>¥1,400-2,500</td>
+                  <td>Universal 和 Warner 二选一；Alcatraz 建议保留。</td>
+                </tr>
+                <tr>
+                  <td>保险/eSIM/杂费</td>
+                  <td>¥1,500-2,000</td>
+                  <td>¥750-1,000</td>
+                  <td>境外旅行险必须买，eSIM 选 10 天流量包。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <aside class="budget-total">
+            <strong>¥21,800-24,800</strong>
+            <span>预计人均全包。若机票接近 ¥9,500 且选择环球影城，预算会贴近上限；若机票 ¥7,500 且不去环球，人均约 ¥21,800-22,800。</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="band-white">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Action list</span>
+            <h2>预订动作清单</h2>
+          </div>
+          <p class="lead">按优先级执行。价格好的项目先锁，能免费取消的酒店先占坑。</p>
+        </div>
+
+        <div class="checklist">
+          <div class="check-item"><b>1</b><div><strong>今天开始设机票提醒。</strong>携程/Google Flights/航司官网同时监控：上海⇄SFO、上海⇄LAX、香港⇄SFO、香港⇄LAX、上海→LAX/SFO→上海。</div></div>
+          <div class="check-item"><b>2</b><div><strong>机票阈值。</strong>上海⇄SFO 直飞或好转机 ≤¥8,500/人可以买；≤¥7,800/人是很强价格；开口程只有价差 ≤¥1,500/人才买。</div></div>
+          <div class="check-item"><b>3</b><div><strong>酒店先订可取消价。</strong>优先锁 Hotel Caza/Handlery、Best Western Plus Monterey Inn、Oxford Suites Pismo、Hyatt House El Segundo、Hotel 1550 SFO。</div></div>
+          <div class="check-item"><b>4</b><div><strong>租车先订后比价。</strong>用 Alamo/National/Enterprise/Hertz/Avis 预订可取消订单，每周看一次是否降价。确认驾驶人年龄、驾照翻译和押金信用卡。</div></div>
+          <div class="check-item"><b>5</b><div><strong>景点票。</strong>Alcatraz、Getty timed-entry、Universal/Warner Bros、Muir Woods 若加入，都要提前订。Universal 先看票价，超过 US$170/人就考虑 Warner + Santa Monica 替代。</div></div>
+          <div class="check-item"><b>6</b><div><strong>出发前 7 天。</strong>复核 Caltrans Highway 1 路况、酒店停车费、租车保险、行李额和 ESTA/签证状态。中国护照赴美通常需要有效美国签证。</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources" class="band-blue">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sources</span>
+            <h2>主要数据来源</h2>
+          </div>
+          <p class="lead">这些来源用于建立价格区间、路线可行性和官方规则。正式付款前仍需在对应平台重新确认日期、税费、行李和取消条款。</p>
+        </div>
+
+        <ul class="source-list">
+          <li><a href="https://www.trip.com/flights/airport-hkg-city-lax/" target="_blank" rel="noreferrer">Trip.com HKG → LAX 价格洞察</a>：九月往返均价约 US$820。</li>
+          <li><a href="https://www.trip.com/flights/airport-hkg-city-sfo/" target="_blank" rel="noreferrer">Trip.com HKG → SFO 价格洞察</a>：九月往返均价约 US$836。</li>
+          <li><a href="https://www.trip.com/flights/shanghai-to-san-francisco/airfares-sha-sfo/" target="_blank" rel="noreferrer">Trip.com 上海 → SFO</a>：九月往返均价约 US$1,039，直飞约 11.5 小时。</li>
+          <li><a href="https://www.expedia.com/lp/flights/pvg/sfo/shanghai-to-san-francisco" target="_blank" rel="noreferrer">Expedia PVG → SFO</a>：PVG-SFO 有 United 和 China Eastern 直飞。</li>
+          <li><a href="https://www.trip.com/flights/airport-pvg-lax/" target="_blank" rel="noreferrer">Trip.com PVG → LAX</a>：九月往返均价约 US$1,147。</li>
+          <li><a href="https://www.trip.com/flights/guangzhou-to-los-angeles/airfares-can-lax/" target="_blank" rel="noreferrer">Trip.com CAN → LAX</a>：九月往返均价约 US$1,059，南航有直飞。</li>
+          <li><a href="https://www.trip.com/flights/beijing-to-los-angeles/airfares-bjs-lax/" target="_blank" rel="noreferrer">Trip.com BJS → LAX</a>：九月往返均价约 US$1,247。</li>
+          <li><a href="https://www.trip.com/flights/beijing-to-san-francisco/airfares-bjs-sfo/" target="_blank" rel="noreferrer">Trip.com BJS → SFO</a>：九月往返均价约 US$903。</li>
+          <li><a href="https://www.kayak.com/San-Francisco-Airport-Car-Rentals.SFO.cap.ksp" target="_blank" rel="noreferrer">KAYAK SFO 租车</a>：SFO 近期基础小型车约 US$30/天起。</li>
+          <li><a href="https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-1-14-26" target="_blank" rel="noreferrer">Caltrans Highway 1</a>：Regent's Slide 段已宣布恢复通行，但 Big Sur 仍需出发前复核。</li>
+          <li><a href="https://www.nps.gov/alca/planyourvisit/fees.htm" target="_blank" rel="noreferrer">NPS Alcatraz Fees</a>：恶魔岛 Day Tour 成人票约 US$47.95。</li>
+          <li><a href="https://www.getty.edu/visit/center/?outputType=chromeless" target="_blank" rel="noreferrer">Getty Center</a>：免费入场，需 timed-entry reservation，停车另付。</li>
+          <li><a href="https://griffithobservatory.org/visit/getting-here/" target="_blank" rel="noreferrer">Griffith Observatory</a>：建筑、场地和公共望远镜免费，现场停车收费。</li>
+          <li><a href="https://www.nps.gov/muwo/planyourvisit/fees.htm" target="_blank" rel="noreferrer">Muir Woods NPS</a>：成人门票 US$15，停车/接驳需预约。</li>
+          <li><a href="https://www.immd.gov.hk/eng/services/visas/overseas-chinese-entry-arrangement.html" target="_blank" rel="noreferrer">香港入境事务处</a>：中国护照经香港前往第三国，符合条件可获 7 天过境停留。</li>
+          <li><a href="https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html" target="_blank" rel="noreferrer">美国国务院 Visitor Visa</a>：赴美旅游签证官方说明。</li>
+        </ul>
+
+        <p class="print-note">打印建议：浏览器选择“打印为 PDF”，页面已做打印样式优化。</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
